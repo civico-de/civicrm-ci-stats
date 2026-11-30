@@ -912,3 +912,150 @@ number,merged_at,title
 38125,2026-11-17T15:15:45Z,Composer - Remove transitive-only packages
 38127,2026-11-17T19:32:44Z,UtilsRule - Inline credit card validation check
 38129,2026-11-17T20:46:24Z,Drop unsupported adrienrn/php-mimetyper library
+32384,2026-11-24T22:59:40Z,Fix formatLocaleNumericRoundedByOptionalPrecision to correctly handle strings
+33936,2025-11-04T21:22:00Z,dev/core#6087 Queue up recording of Tracked Opens and Click throughs …
+34575,2026-01-26T10:24:55Z,"Move assignment of profile fields for Contribution & Membership Online templates to WorkflowMessage subsystem, add preview"
+36116,2026-06-30T20:21:29Z,(NFC) Fix components doc link
+36118,2026-07-02T08:37:07Z,Clarify website URL input
+36437,2026-08-15T07:45:00Z,"SearchKit - When filtering a hierarchical entity, don't exclude children"
+36999,2026-11-30T20:00:56Z,dev/core#6722 - Link the related entity (if present) on the Contribut…
+37332,2026-11-27T08:15:47Z,CiviMail - Remove unused MailingJob::isTemporaryError()
+37336,2026-11-27T08:09:08Z,FlexMailer - Tidy extension metadata and docs
+37476,2026-11-23T14:54:16Z,CiviCase - Cache case-role autofill options per request
+37482,2026-11-20T13:01:04Z,CiviCase - Fire caseChange again after a listener error
+37489,2026-11-20T13:01:32Z,"APIv4 AJAX, REST - Return a JSON error response when a PHP error is thrown"
+37529,2026-11-20T13:00:51Z,Financial ACLs show restricted edit and delete links on non-English sites
+37533,2026-11-24T01:22:40Z,dev/core#6852 Batch-cancelling pay-later participants leaves their contributions open on multilingual sites
+37534,2026-11-26T06:32:01Z,Financial ACLs hide the Delete link instead of Edit on contributions with restricted line items
+37610,2026-11-24T17:23:00Z,"PR Commands - Guard RC/stable mix-ups, accept rc/stable names, add /backport"
+37637,2026-11-20T13:02:00Z,SearchKit - Derive DB entity column specs without permission checks
+37735,2026-11-19T04:23:42Z,[REF] afForm - prefer standard JSON and tokens for conditionals
+37794,2026-11-19T22:59:56Z,Backoffice Contribution form - use Payment.create (v4) for the balance for any status change landing on Completed
+37798,2026-11-23T15:34:09Z,[REF] consolidate Standalone security services
+37838,2026-11-20T13:01:47Z,sendResponse - Stop merging Set-Cookie values into one broken cookie
+37864,2026-11-18T20:36:57Z,Accept JSON request bodies on the API AJAX endpoints
+37931,2026-11-23T14:34:38Z,Bump Minimal Install php version to be 8.2 and bump phpspreadsheet to…
+37969,2026-11-26T16:16:42Z,Reports - count pager totals without SQL_CALC_FOUND_ROWS
+37987,2026-11-26T16:25:01Z,Performance - Searchkit rowcount without link processing
+38003,2026-11-27T17:02:31Z,Entity Facades
+38007,2026-11-26T17:12:00Z,dev/core#6916 dev/core#6913 Case manager fixes
+38012,2026-11-20T12:24:16Z,Group form - cleanup legacy group selector code
+38019,2026-11-26T16:22:22Z,dev/core#6927 issue with download to excel from search kit
+38033,2026-11-18T15:15:48Z,dev/core#6918 Note that formLink() links must set 'weight'
+38035,2026-11-20T11:44:13Z,dev/core#6918 Add weight to action links that don't go through formLink()
+38040,2026-11-23T19:42:39Z,Membership - Find inherited memberships across several relationship types
+38052,2026-11-26T14:19:42Z,Handle deleted mailings in A/B tests
+38080,2026-11-30T19:28:32Z,Settings - Read true/false strings as booleans on Boolean settings
+38100,2026-11-23T05:36:45Z,Ref - Update CustomDataTrait to use Api4
+38114,2026-11-22T21:57:09Z,REF - Make ContactType methods more efficient
+38117,2026-11-26T16:50:36Z,Api4 - Cleanup Group.refresh action
+38121,2026-11-22T03:51:00Z,AdminUI - Improve contact type screen and edit form
+38130,2026-11-18T04:05:05Z,Contribution page: record the processed payment with Payment::create
+38131,2026-11-24T19:53:09Z,dev/core#6938 - Afform: Stop wrapping style/script in CDATA on save
+38132,2026-11-26T16:20:14Z,show counties with name of state
+38133,2026-11-20T23:34:46Z,SearchKit - Fix chainSelect and Autocompletes in embedded default displays
+38134,2026-11-18T15:13:16Z,Remove unnecessary dependency symfony/var-dumper
+38135,2026-11-20T00:38:09Z,use api4 rather than DAO for Email on_hold update
+38137,2026-11-18T00:53:13Z,remove misleading CRM_Core_Error::movedSiteError
+38138,2026-11-18T16:27:17Z,Fix incorrect @var type for Options::$_gLabel
+38140,2026-11-18T16:32:06Z,Event Aggregate custom search shows participant roles in the Event Type column
+38142,2026-11-18T17:19:57Z,Deprecate Contribution.completetransaction in favour of Payment.create
+38145,2026-11-18T20:38:48Z,Add Nicholas-hosein-pw to contributor-key.yml
+38150,2026-11-19T17:11:38Z,MembershipPayment - Fix deleteMembershipPayment to call hooks properly
+38151,2026-11-18T20:38:51Z,Contribution - Consolidate delete functions and use transaction for all deletes
+38152,2026-11-20T19:30:59Z,Crypto - Replace phpseclib libraries with openssl
+38153,2026-11-18T21:39:29Z,pr-commands.yml: Fix /lint workflow using buildkit's tools/install.php
+38155,2026-11-18T22:24:25Z,Merge 6.21 to master
+38156,2026-11-19T03:53:42Z,"Contribution receipt preview raises ""Undefined array key entity_table"" when a non-quick-config price set exists"
+38157,2026-11-20T13:02:32Z,SearchKit - Display placed twice on a form shows the wrong rows when one instance's filters are a subset of the other's
+38160,2026-11-19T22:54:01Z,Merge 6.21 to master
+38162,2026-11-20T13:04:40Z,CRM_Utils_Pager - Remove dependence on PEAR Pager
+38166,2026-11-19T20:03:14Z,Delete tools/scripts/tpl-lint
+38167,2026-11-24T17:09:22Z,"Fresh installs get a non-unique uf_match (uf_id, domain_id) index"
+38168,2026-11-20T23:12:51Z,CRM_Utils_PDF_Document - Replace TbsZip with ZipArchive
+38169,2026-11-26T17:15:45Z,dev/core#6894 SearchKit - Enable Actions on Multiple Entities
+38170,2026-11-19T22:53:21Z,Remove broken FirstData payment processor
+38171,2026-11-20T11:45:34Z,Setup/CodeGen - Remove dead EFv1 code
+38173,2026-11-20T12:54:56Z,"[REF] simplify negations in ArrayQueryActionTrait::compareValues, align afForm compareValues "
+38179,2026-11-20T02:56:35Z,Switch extension tests to apiv4
+38180,2026-11-20T02:56:37Z,EwayTest & ElavonTest - remove apiv4
+38181,2026-11-20T01:59:29Z,Switch CRM_Dedupe_BAO_RuleGroupTest to apiv4
+38182,2026-11-20T03:16:13Z,Switch CRM_Dedupe DedupeFinderTest & MergerTest to apiv4
+38183,2026-11-20T03:45:56Z,Switch CRM_Pledge_BAO_PledgePaymentTest to apiv4
+38184,2026-11-23T03:38:07Z,Switch CRM_Campaign tests to apiv4
+38185,2026-11-20T03:44:44Z,Switch CRM_Batch & CRM_Financial_Page_AjaxTest to apiv4
+38186,2026-11-20T03:44:43Z,Switch CRM_Price PriceFieldValueTest & Form_FieldTest to apiv4
+38187,2026-11-20T11:45:48Z,Api4 - Add test for deleting case tags
+38188,2026-11-20T13:13:50Z,Fix deleteRecord return-value handling
+38193,2026-11-20T13:19:02Z,PR Commands - Pass PR details to scripts via env
+38194,2026-11-20T14:50:47Z,Fix RestTest::testAjaxJsonPhpError failing on master since #37489
+38196,2026-11-24T16:10:24Z,Afform - A rejected save is swallowed and the form reports success
+38197,2026-11-20T19:45:31Z,Fix reversed str_contains arguments in prepareOrderBy
+38198,2026-11-20T19:52:50Z,Performance - Skip HTMLInputCoder::transcode() when possible
+38199,2026-11-20T22:32:15Z,Performance - Cache empty results in CRM_ACL_BAO_ACL::group()
+38201,2026-11-23T22:30:33Z,Queue - Claim items without table locking (rebase of #36635)
+38202,2026-11-24T17:16:42Z,Fix reversed string search arguments
+38205,2026-11-22T21:57:41Z,Remove unused reference to packages/jquery/css/images
+38206,2026-11-22T22:00:32Z,Remove references to obsolete json2.js
+38207,2026-11-22T22:09:43Z,Replace jquery.tableHeader.js with CSS position: sticky
+38208,2026-11-22T22:02:34Z,Remove unused jquery.mousewheel script include
+38210,2026-11-22T19:31:21Z,Check OpenSSL IV length before generating random bytes
+38212,2026-11-23T10:09:35Z,Afform - More efficient Get action
+38213,2026-11-22T22:41:44Z,Remove deprecated ProfileEditor and Backbone stack
+38216,2026-11-23T03:41:27Z,"Switch CRM_Event QueryTest, ParticipantStatusTest & ManageEventTest to apiv4"
+38217,2026-11-23T03:41:50Z,Switch CRM_Member_Form_Task_PDFLetterTest to apiv4
+38219,2026-11-23T13:59:41Z,Switch CRM_Core_BAO_EmailTest & CRM_Core_PaymentTest to apiv4
+38220,2026-11-23T03:44:21Z,Switch CRM_Group_Form_EditTest to apiv4
+38223,2026-11-23T03:53:45Z,Switch Civi\CCase\SequenceListenerTest to apiv4
+38224,2026-11-23T21:06:08Z,Switch group test classes to CustomDataTrait and apiv4
+38225,2026-11-23T04:07:34Z,Remove redundant custom group & field deletes from tests
+38226,2026-11-23T04:12:54Z,Switch flexmailer tests to apiv4
+38227,2026-11-23T04:22:02Z,Use apiv4 for financialacls test fixtures
+38228,2026-11-23T04:31:20Z,Use apiv4 for legacycustomsearches test fixtures
+38233,2026-11-23T20:49:25Z,Convert participant order test helpers to apiv4 Order.create
+38234,2026-11-30T20:26:53Z,Remove apiv3 usage from sequentialcreditnotes extension
+38235,2026-11-23T16:53:20Z,dev/core#6956 - Make World Region autocomplete search by name
+38238,2026-11-23T20:14:35Z,"Afform - label the Pages submit button ""Submit"" when no text has been set"
+38241,2026-11-24T01:48:39Z,Replace PHPgettext with phpmyadmin/motranslator
+38243,2026-11-23T20:14:01Z,Test coverage for recurring contributions submitted through an Afform checkout
+38251,2026-11-23T20:48:44Z,6.21
+38252,2026-11-24T14:29:33Z,Fix phpdoc return type for getMatch()
+38253,2026-11-23T21:41:20Z,Use apiv4 for price field and recurring contribution setup in OrderTrait
+38259,2026-11-24T14:47:02Z,dev/core#6939 Case Print Report - drop sortValues before rendering activities
+38260,2026-11-24T15:09:56Z,dev/core#5075 Profile fields - don't list Grant fields under Contact
+38261,2026-11-26T06:04:40Z,dev/core#6955 - Fix {contact.world_region} not rendering in address display format
+38263,2026-11-24T17:06:18Z,"Tests - fix two flaky tests (QuickForm container leak, activity order)"
+38264,2026-11-25T14:28:13Z,Fix preserveDBName for prefix and suffix
+38265,2026-11-25T20:24:59Z,crmUiDatepicker - Accept a stored datetime in a date-only picker
+38266,2026-11-25T18:00:38Z,dev/core#6954 - Fix Return to Search button on Export map form
+38271,2026-11-25T07:59:55Z,Fix SearchKit dropdown link styling in Riverlea on Joomla
+38272,2026-11-25T06:31:53Z,6.21
+38278,2026-11-25T15:02:11Z,PHP 8.6 fix for phpunit-crm-4 failures
+38283,2026-11-26T22:17:21Z,Add UK countries to the country list
+38294,2026-11-25T20:53:18Z,6.21
+38295,2026-11-26T21:37:32Z,6.21
+38300,2026-11-26T14:04:19Z,hook_civicrm_links - recommend 'bit' and explain how to find existing links
+38302,2026-11-26T14:09:02Z,Correct CRM_Contact_BAO_Query_Hook::singleton() return annotation
+38303,2026-11-26T14:10:30Z,Correct buildCustom() parameter docblocks
+38304,2026-11-27T05:46:20Z,PHP 8.6 fix: patch pear/mail_mime to use instanceof instead of is_a()
+38305,2026-11-26T15:08:07Z,Remove dead Task_Register check from setFeeDefaults()
+38306,2026-11-26T14:21:12Z,Use integer offsets for getRows() sort field parts
+38307,2026-11-26T14:47:29Z,Mink tests - ChromeObserverTest fails when the failed fetch takes over a second
+38309,2026-11-26T15:11:33Z,Fix sort parameter docblocks
+38310,2026-11-30T18:43:44Z,River - Remove contactLayout overrides
+38312,2026-11-30T18:49:50Z,REF - Use PHP8 str functions
+38314,2026-11-26T20:20:19Z,Fix contact ID passed to Individual name token processor
+38318,2026-11-26T21:37:30Z,6.21
+38319,2026-11-26T22:49:23Z,regen after 38283
+38320,2026-11-27T01:19:17Z,Add deprecation notes to code used for the legacy search builder
+38324,2026-11-30T19:26:40Z,Profile form: read form elements null-safely in Dynamic.tpl
+38328,2026-11-29T12:41:23Z,PHP 8.6 fix : ValueError: is_dir(): Argument #1 () must not contain any null bytes
+38330,2026-11-30T20:54:35Z,Mailing - Protect Mosaico templateOptions from being corrupted
+38331,2026-11-29T19:26:20Z,provide option to select multiple event types in search
+38333,2026-11-30T05:09:22Z,Alternate to 36888
+38334,2026-11-29T02:21:22Z,Composer - Remove symfony/polyfill-php82
+38337,2026-11-30T19:20:56Z,Contact tokens - do not fetch the contact again for a token that was fetched and is empty
+38339,2026-11-30T19:18:23Z,PHP 8.6 fix : Method SplFileObject::getCsvControl() is deprecated since 8.6
+38342,2026-11-30T19:58:22Z,iframe - fix wildcard route matching with line breaks
+38346,2026-11-30T19:29:38Z,remove dead button code from surveys
+38348,2026-11-30T19:13:31Z,fix survey activity handling when no survey activity types are configured
