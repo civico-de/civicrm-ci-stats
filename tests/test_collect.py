@@ -14,6 +14,7 @@ NOW = datetime(2026, 11, 9, 4, 0, tzinfo=UTC)
 ALL_JOBS = (FIXTURES / "all-jobs.html").read_text()
 BATCH = (FIXTURES / "batch.html").read_text()
 TASK = (FIXTURES / "task-success.html").read_text()
+QUEUED = (FIXTURES / "task-queued.html").read_text()
 GREEN = TASK.replace("phpunit-e2e phpunit-uf", "phpunit-api4")
 PR_URL = f"{collect.BASE}/batch/CiviCRM-PR"
 TOKEN = "test-token"
@@ -70,6 +71,10 @@ class Parsing(unittest.TestCase):
     def test_batch_without_task_links_raises(self):
         with self.assertRaises(collect.ParseError):
             collect.parse_batch(BATCH.replace("/20893629/", "/renamed/"), "CiviCRM-PR", 20893629)
+
+    def test_task_still_in_the_jenkins_queue_is_queued(self):
+        params, details = collect.parse_task(QUEUED)
+        self.assertEqual((params["SUITE"], details["status"]), ("phpunit-crm-1", "QUEUED"))
 
     def test_empty_last_parameter_is_empty(self):
         params, _ = collect.parse_task(TASK.replace("<td>disable</td>", "<td></td>"))
@@ -230,6 +235,13 @@ class Running(unittest.TestCase):
         pages = {**finished(20893632), f"{PR_URL}/20893631": batch_page(20893631, pending=1), f"{PR_URL}/20893631/684100": GREEN,
                  f"{PR_URL}/20893631/684101": TASK.replace('"status": "FINALIZED"', '"status": "RUNNING"')}
         pages[f"{PR_URL}/20893631"] = batch_page(20893631, pending=1, stamp="2026-11-01T00:00:00+00:00")
+        summary = self.go(Site(pages), start_id=20893631)
+        self.assertEqual((summary["abandoned"], summary["last_id"], summary["jobs"]), (1, 20893632, 3))
+
+    def test_stale_batch_with_a_task_stuck_in_the_queue_does_not_block(self):
+        pages = {**finished(20893631), **finished(20893632)}
+        pages[f"{PR_URL}/20893631"] = batch_page(20893631, pending=1, stamp="2026-11-01T00:00:00+00:00")
+        pages[f"{PR_URL}/20893631/684101"] = QUEUED
         summary = self.go(Site(pages), start_id=20893631)
         self.assertEqual((summary["abandoned"], summary["last_id"], summary["jobs"]), (1, 20893632, 3))
 

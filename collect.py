@@ -76,6 +76,9 @@ def parse_task(page):
     """Return the task's parameters and the Jenkins detail record."""
     match = re.search(r'\{\s*"jenkinsJob".*?\}', html.unescape(page), flags=re.DOTALL)
     if match is None:
+        # A task Jenkins never picked up shows only its queue entry, no build record.
+        if re.search(r"Jenkins Queue ID : \d+", text_of(page)):
+            return parse_params(page), {"status": "QUEUED"}
         raise ParseError("task: Jenkins detail record not found")
     try:
         details = json.loads(match.group(0))
@@ -156,7 +159,10 @@ def collect_batch(fetch, kind, batch, info, pause, workers):
     for task, status, page in pages:
         if status == 404:
             raise ParseError(f"batch {kind}/{batch}: listed task {task} returns 404")
-        params, details = parse_task(page)
+        try:
+            params, details = parse_task(page)
+        except ParseError as error:
+            raise ParseError(f"batch {kind}/{batch}/{task}: {error}") from error
         if details["status"] != "FINALIZED":
             print(f"note: {kind}/{batch}/{task} is {details['status']}", file=sys.stderr)
             unfinished += 1

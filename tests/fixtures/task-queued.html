@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test phpunit-crm-1 on CiviCRM master (drupal-clean php83m80) (#694657)</title>
+  <style>
+    :root {
+      --duderino-nav-bg: #0c4524;
+      --duderino-nav-fg: white;
+    }
+  </style>
+  <link rel="stylesheet" href="https://test.civicrm.org/duderino/lib/bootstrap/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://test.civicrm.org/duderino/assets/duderino.css">
+  <script src="https://test.civicrm.org/duderino/lib/jquery.min.js?t=0ef9f8812b49"></script>
+  <script src="https://test.civicrm.org/duderino/lib/bootstrap/dist/js/bootstrap.min.js?t=0ef9f8812b49"></script>
+  <script src="https://test.civicrm.org/duderino/lib/htmx.min.js?t=0ef9f8812b49"></script>
+  <script src="https://test.civicrm.org/duderino/lib/moment.js?t=0ef9f8812b49"></script>
+  <script src="https://test.civicrm.org/duderino/assets/duderino.js?t=0ef9f8812b49"></script>
+
+</head>
+<body>
+<div class="container">
+  <div class="page-paused">
+    <span class="label label-primary" title="Page updates temporarily paused" aria-hidden="true">
+      <span class="glyphicon glyphicon-pause" aria-hidden="true"></span> Paused
+    </span>
+  </div>
+
+  <nav class="navbar">
+    <div class="container-fluid">
+      <div class="dropdown duderino-hamburger-container">
+        <button class="dropdown-toggle duderino-hamburger" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+        <ul class="dropdown-menu">
+                      <li>
+              <a href="https://test.civicrm.org/duderino/">
+                Duderino              </a>
+            </li>
+                      <li>
+              <a href="https://test.civicrm.org/">
+                Jenkins              </a>
+            </li>
+                      <li>
+              <a href="https://test.civicrm.org/auth/realms/test.c.o/account/">
+                Test Accounts              </a>
+            </li>
+                  </ul>
+      </div>
+
+            <a class="navbar-text duderino-navbar-title" href="https://test.civicrm.org/duderino/">
+        Duderino      </a>
+      <div class="collapse navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="https://test.civicrm.org/duderino/">Batches</a></li>
+          <li><a href="https://test.civicrm.org/duderino/all-jobs">Jobs</a></li>
+
+                      <li>
+              <a href="https://test.civicrm.org/duderino/login">Login</a>
+            </li>
+                  </ul>
+      </div>
+    </div>
+  </nav>
+
+    <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="https://test.civicrm.org/duderino/">Duderino</a></li><li class="breadcrumb-item"><a href="https://test.civicrm.org/duderino/?filter=CiviCRM-Dev-Periodic">CiviCRM-Dev-Periodic</a></li><li class="breadcrumb-item"><a href="https://test.civicrm.org/duderino/batch/CiviCRM-Dev-Periodic/20894099">#20894099</a></li>    </ol>
+  </nav>
+  
+    <div class="page-header">
+        <h1>Test phpunit-crm-1 on CiviCRM master (drupal-clean php83m80) (#694657)</h1>
+          </div>
+  
+  <div id="task-details" class="panel panel-default"><div class="panel-heading"><h2 class="panel-title"><a data-toggle="collapse" data-parent="#task-details" href="#task-details-body"><span class="glyphicon glyphicon-file text-default"></span> Task Details</a></h2></div><div id="task-details-body" class="panel-collapse collapse in"><div class="panel-body"><p><strong>Title</strong>: <span>Test phpunit-crm-1 on CiviCRM master (drupal-clean php83m80)</span></p><p><strong>Github Name</strong>: <span>Test phpunit-crm-1 on CiviCRM master (drupal-clean php83m80)</span></p><p><strong>Created</strong>: <ui-timestamp format="absolute" value="2026-11-17T21:00:01+00:00"></ui-timestamp></p><p><strong>Batch ID</strong>: <span>20894099</span></p><p><strong>Task ID</strong>: <span>694657</span></p></div></div></div><div id="task-params" class="panel panel-default"><div class="panel-heading"><h2 class="panel-title"><a data-toggle="collapse" data-parent="#task-params" href="#task-params-body"><span class="glyphicon glyphicon-file text-default"></span> Parameters</a></h2></div><div id="task-params-body" class="panel-collapse collapse in"><div class="panel-body"><table class="table table-striped">
+<thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+<tbody><tr><td><code>_job</code></td><td><code>CiviCRM-Test-QLow</code></td></tr><tr><td><code>CIVIVER</code></td><td><code>master</code></td></tr><tr><td><code>BLDTYPE</code></td><td><code>drupal-clean</code></td></tr><tr><td><code>BKPROF</code></td><td><code>php83m80</code></td></tr><tr><td><code>SUITE</code></td><td><code>phpunit-crm-1</code></td></tr><tr><td><code>ORNERY</code></td><td><code>enable</code></td></tr></tbody>
+</table>
+</div></div></div><div id="panel-0" class="panel panel-default"><div class="panel-heading"><h2 class="panel-title"><a data-toggle="collapse" data-parent="#panel-0" href="#panel-0-body"><span class="glyphicon glyphicon-remove text-danger" aria-label="Failure" title="Failure"></span> Jenkins Queue (#662999)</a></h2></div><div id="panel-0-body" class="panel-collapse collapse"><div class="panel-body"><p><strong>Jenkins Job</strong>: CiviCRM-Test-QLow</p><p><strong>Jenkins Queue ID</strong>: 662999</p><p><strong>Abandoned At</strong>: <ui-timestamp format="absolute" value="2026-11-18T03:00:16+00:00"></ui-timestamp></p><p><strong>Created At</strong>: <ui-timestamp format="absolute" value="2026-11-17T21:00:01+00:00"></ui-timestamp></p><p><strong>Batch ID</strong>: <span>20894099</span></p><p><strong>Task ID</strong>: <span>694657</span></p></div></div></div></div>
+</body>
+</html>
