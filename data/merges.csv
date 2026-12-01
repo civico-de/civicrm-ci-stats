@@ -1060,3 +1060,19 @@ number,merged_at,title
 38346,2026-11-30T19:29:38Z,remove dead button code from surveys
 38348,2026-11-30T19:13:31Z,fix survey activity handling when no survey activity types are configured
 38350,2026-12-01T00:59:12Z,Merge 6.21 to master
+37943,2026-12-01T20:37:54Z,Hooks - Use EntityParamsTrait in DAO pre/post
+38066,2026-12-01T15:38:50Z,AdminUI - Improve Manage Groups screen
+38204,2026-12-01T15:44:58Z,Angular - Only fetch module data once during page-load
+38211,2026-12-01T15:40:00Z,AfformAdmin - Fix dropdown menu alignment
+38215,2026-12-01T15:36:44Z,CSS - Consolidate 3 sticky classes
+38218,2026-12-01T15:39:29Z,"Switch CRM_Contribute TaskTest, Page_AjaxTest & ContributionPageTranslationTest to apiv4"
+38257,2026-12-01T15:40:34Z,Afform - Always require name in URL when viewing submissions
+38262,2026-12-01T21:33:50Z,FormBuilder: resolve token after prefill
+38299,2026-12-01T11:03:10Z,Discourage AI from trying to patch functions we will leap to the user_dashboard extension
+38301,2026-12-01T15:43:33Z,"tellafriend - move tell-a-friend link handling to the extension, remove weird `$hints` var"
+38335,2026-12-01T15:34:25Z,Move jquery.form from packages to core via composer
+38338,2026-12-01T15:33:42Z,SearchKit - Fix exporting afforms from main edit screen
+38362,2026-12-01T14:38:19Z,Merge 6.21 to master
+38363,2026-12-01T15:33:05Z,Afform - Fix 'blockInUse' to work with extra fields
+38365,2026-12-01T15:32:28Z,Install - Cleanup civicrm_country.tpl
+38370,2026-12-01T20:56:09Z,SearchKit - Fix testCheckLinkConditionsWithLogicalOperators on master
