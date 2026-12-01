@@ -1059,3 +1059,4 @@ number,merged_at,title
 38342,2026-11-30T19:58:22Z,iframe - fix wildcard route matching with line breaks
 38346,2026-11-30T19:29:38Z,remove dead button code from surveys
 38348,2026-11-30T19:13:31Z,fix survey activity handling when no survey activity types are configured
+38350,2026-12-01T00:59:12Z,Merge 6.21 to master
