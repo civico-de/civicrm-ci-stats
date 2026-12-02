@@ -1076,3 +1076,20 @@ number,merged_at,title
 38363,2026-12-01T15:33:05Z,Afform - Fix 'blockInUse' to work with extra fields
 38365,2026-12-01T15:32:28Z,Install - Cleanup civicrm_country.tpl
 38370,2026-12-01T20:56:09Z,SearchKit - Fix testCheckLinkConditionsWithLogicalOperators on master
+36616,2026-08-28T17:40:33Z,Fix for #6715 - Proximity search can exclude contacts at the exact coordinates
+38048,2026-12-02T05:32:45Z,Redirect apiv3 delete calls to apiv4
+38222,2026-12-02T03:29:42Z,Look up the processor type by name with apiv4 in paymentProcessorCreate()
+38232,2026-12-02T13:34:48Z,Stop setting apiVersion as 3 in Api3TestTrait
+38357,2026-12-02T15:25:53Z,Performance - resolve option group ids and names from a cached map instead of a query per lookup
+38358,2026-12-02T14:58:34Z,Performance - use cached functions to read custom field/group info
+38359,2026-12-02T15:37:43Z,Drupal8 - Include permission descriptions in the permission list
+38361,2026-12-02T14:12:10Z,Relationship - Use contact_id_b in the membership direction filter
+38366,2026-12-02T02:10:08Z,Dompdf: time out fetches of remote CSS and images after 30 seconds
+38367,2026-12-02T14:19:01Z,Invoice download: save the activity's copy before streaming the PDF
+38372,2026-12-01T21:51:19Z,Update contributor-key.yml
+38374,2026-12-02T02:01:43Z,PHP8 - Avoid dynamic property deprecation in Export forms
+38377,2026-12-02T01:01:57Z,6.21
+38391,2026-12-02T04:51:11Z,Discourage ai from fixing apiv3
+38393,2026-12-02T03:10:30Z,Merge 6.21 to master
+38394,2026-12-02T07:20:49Z,dev/core#6957 Fix ConfirmTest processor type after 6.21 merge
+38396,2026-12-02T05:44:02Z,6.21
