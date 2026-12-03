@@ -1093,3 +1093,38 @@ number,merged_at,title
 38393,2026-12-02T03:10:30Z,Merge 6.21 to master
 38394,2026-12-02T07:20:49Z,dev/core#6957 Fix ConfirmTest processor type after 6.21 merge
 38396,2026-12-02T05:44:02Z,6.21
+31892,2025-01-28T08:31:47Z,SearchKit - Fix tally with long column names
+32002,2025-02-08T16:33:54Z,[REF] CRM/Activity - Refactor out uses of deprecated CRM_Utils_Array::value.
+32003,2025-02-08T17:20:01Z,[REF] Admin - Refactor out uses of deprecated CRM_Utils_Array::value
+32027,2025-02-13T19:19:14Z,dev/core#4923 CustomField - Don't index disabled fields
+32049,2025-02-11T13:54:47Z,[REF] CRM/Activity - Refactor out uses of deprecated CRM_Utils_Array::value
+32051,2025-02-11T13:56:22Z,[REF] CRM/Case - Refactor out uses of deprecated CRM_Utils_Array::value
+32052,2025-02-12T12:28:49Z,[REF] Member/Pledge - Refactor out uses of deprecated CRM_Utils_Array::value
+33483,2026-12-03T01:56:27Z,Afform - Remove ts() from form markup
+35427,2026-04-16T12:35:49Z,Ext - Move upgrade/schema files to consistent location.
+35514,2026-05-01T10:41:37Z,Afform - Fix validation and submission of extra fields
+35539,2026-04-30T13:37:31Z,[REF] Afform - More arrow functions
+36392,2026-08-03T10:30:33Z,Cleanup - Refactor out calls to deprecated CRM_Utils_Array::value
+36403,2026-08-03T18:25:58Z,PR-Commands - Fix multi-line comment parsing
+36508,2026-08-17T08:18:01Z,Hook - Note deprecation of hook_civicrm_alterAPIPermissions
+36526,2026-08-20T01:35:42Z,[REF] SearchKit - Cleaup variables in Run action
+36561,2026-08-22T02:56:02Z,Noisily deprecate obsolete function
+37142,2026-12-02T18:46:27Z,FormBuilder: Add options for processing after verification confirmation
+37834,2026-12-03T19:01:25Z,Clear symlinked cache and upload directories
+38109,2026-12-02T20:30:47Z,Report - Add option to skip emailing empty reports
+38229,2026-12-02T21:47:56Z,MergerTest - use custom data trait
+38323,2026-12-03T14:40:23Z,Prevent label repeats in SK for custom reference fields
+38327,2026-12-03T14:39:56Z,Don't let one bad SearchDisplay take down a whole page
+38336,2026-12-03T14:39:23Z,EntityTokens - render an empty label token as empty instead of failing
+38392,2026-12-03T03:52:36Z,AdminUI - Fix bugs in customField display reconciliation
+38397,2026-12-03T01:52:43Z,dev/core#6981 Custom data: un-localize numbers cached for the reload …
+38401,2026-12-02T20:17:49Z,6.21
+38402,2026-12-02T21:34:29Z,6.21
+38403,2026-12-02T21:47:09Z,6.21
+38404,2026-12-03T01:08:56Z,Remove wkhtmltopdf
+38405,2026-12-02T23:17:08Z,Update Release Notes
+38406,2026-12-03T01:48:45Z,"Port: ""Fix CiviCRM footer on frontend pages"" to master"
+38407,2026-12-03T01:50:21Z,"Port: ""WordPress - Post front-end forms for non-public routes back to the front end"" to master"
+38409,2026-12-03T07:27:45Z,OptionValue - Deprecate unused function
+38416,2026-12-03T17:06:20Z,Merge 6.22 to master
+38417,2026-12-03T16:54:34Z,Avoid metadata flush for role permission updates
