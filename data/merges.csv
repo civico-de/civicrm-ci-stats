@@ -1137,3 +1137,10 @@ number,merged_at,title
 38422,2026-12-03T20:29:34Z,Smart groups - Rebuild fails when the search's contact column is empty for some rows
 38435,2026-12-04T02:09:53Z,Wrong end date when renewing a rolling membership as a fixed-period type
 38438,2026-12-04T04:59:29Z,dev/core#6202 - Don't break quoted HTML values when wrapping email lines
+30711,2024-07-18T17:40:35Z,"Revert ""[REF] Get rid of hidden submit button no longer used in report"""
+36339,2026-07-29T17:46:17Z,show primary members only as default filter
+38083,2026-12-04T16:12:22Z,Facet counts for afform search displays
+38439,2026-12-04T18:53:31Z,APIv4 - Restrict entity and action names to PHP identifiers
+38440,2026-12-04T17:36:50Z,Updating a membership through APIv4 recalculates its status although no date changes
+38442,2026-12-04T15:16:26Z,Fix detection of join statements at start of table value
+38444,2026-12-04T15:13:36Z,Improve instructions for linking lab issues
