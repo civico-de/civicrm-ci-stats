@@ -1128,3 +1128,12 @@ number,merged_at,title
 38409,2026-12-03T07:27:45Z,OptionValue - Deprecate unused function
 38416,2026-12-03T17:06:20Z,Merge 6.22 to master
 38417,2026-12-03T16:54:34Z,Avoid metadata flush for role permission updates
+37989,2026-12-04T02:50:28Z,Use a plain text box for rich text custom fields in search forms
+38141,2026-12-04T00:13:45Z,Contribution page: complete a separately-paid free membership with a $0 payment
+38408,2026-12-03T20:43:12Z,dev/core#6984 Offer contact id in activity import when contact type is set
+38415,2026-12-03T23:22:05Z,"Contribution pages: assign amount to the template unformatted, so crmMoney does not reformat it"
+38420,2026-12-04T02:11:00Z,Ang - Deprecate old D3 module
+38421,2026-12-03T20:27:37Z,APIv4 - Empty clause group nested in another group causes SQL syntax error
+38422,2026-12-03T20:29:34Z,Smart groups - Rebuild fails when the search's contact column is empty for some rows
+38435,2026-12-04T02:09:53Z,Wrong end date when renewing a rolling membership as a fixed-period type
+38438,2026-12-04T04:59:29Z,dev/core#6202 - Don't break quoted HTML values when wrapping email lines
