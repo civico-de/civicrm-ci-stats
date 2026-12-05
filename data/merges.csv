@@ -1147,3 +1147,7 @@ number,merged_at,title
 38431,2026-12-05T00:20:17Z,6.22 to master
 38441,2026-12-04T23:37:56Z,MembershipView: Don't fail without relationship_type_id (fatal PHP error)
 38449,2026-12-04T22:46:54Z,ACL - Type getOrderedActiveACLs contact ID as nullable int
+38460,2026-12-05T16:30:26Z,CKEditor4 - Move everything into the extension
+38463,2026-12-05T16:40:29Z,Contact - Use escape() results in AJAX selection handlers
+38466,2026-12-05T16:15:15Z,Update AGENTS and PR template about security issues
+38467,2026-12-05T16:49:06Z,Add CiviCRM Security Policy
