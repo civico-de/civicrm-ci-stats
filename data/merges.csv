@@ -1153,3 +1153,8 @@ number,merged_at,title
 38467,2026-12-05T16:49:06Z,Add CiviCRM Security Policy
 37901,2026-12-06T04:15:17Z,CiviMail - Skip queued recipients who became undeliverable before sending
 38258,2026-12-06T04:19:52Z,Scheduled Reminders for Membership : fix SQL error for absolute date with repeat
+37573,2026-12-06T13:08:42Z,dev/core#6879 Allow Legal Name for individuals
+38267,2026-12-06T17:52:01Z,FormBuilder - Join without repeat saves any number of submitted records
+38447,2026-12-06T18:17:50Z,APIv4 - Throw when write values have no field name as key
+38462,2026-12-06T15:01:52Z,dev/core#7002 - APIv4 - Add Mailing.submit and Mailing.calculateRecipients
+38474,2026-12-06T13:11:56Z,AdminUI - Add migration guide to README.md
