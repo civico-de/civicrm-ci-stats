@@ -1151,3 +1151,5 @@ number,merged_at,title
 38463,2026-12-05T16:40:29Z,Contact - Use escape() results in AJAX selection handlers
 38466,2026-12-05T16:15:15Z,Update AGENTS and PR template about security issues
 38467,2026-12-05T16:49:06Z,Add CiviCRM Security Policy
+37901,2026-12-06T04:15:17Z,CiviMail - Skip queued recipients who became undeliverable before sending
+38258,2026-12-06T04:19:52Z,Scheduled Reminders for Membership : fix SQL error for absolute date with repeat
