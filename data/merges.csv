@@ -1171,3 +1171,18 @@ number,merged_at,title
 38496,2026-12-07T05:38:09Z,Api4 - Fix faulty groupContact and activityContact counts
 38497,2026-12-07T11:44:36Z,Tests - Remove redundant unit tests and dataProvider cases
 38498,2026-12-07T11:43:53Z,AdminUI - Fix links for activity tab
+37334,2026-12-07T20:43:39Z,REF/TestOnly: CiviMail - Merge MailingSystemTest into FlexMailerSystemTest
+37341,2026-12-07T12:33:17Z,Standalone - Deny web access to private/ and to more backup and dump files
+38244,2026-12-07T14:48:06Z,ChartKit - fix Series chart drawing no lines (transposed key accessors)
+38485,2026-12-07T23:38:48Z,Joomla - Remove obsolete J3 code
+38499,2026-12-07T20:32:31Z,Add tests for price selection during approval registration
+38503,2026-12-07T15:36:58Z,fix Find Contributions link to use the backend CiviCRM route instead …
+38504,2026-12-07T16:17:44Z,Remove unused $count parameter from CRM_Contact_BAO_Query::getQuery
+38505,2026-12-07T19:58:43Z,dev/core#7008 Include price field value description in line item titles of existing contributions
+38507,2026-12-07T15:43:25Z,"iframe - unhide, switch alpha =>beta"
+38508,2026-12-07T20:06:26Z,dev/core#7009 Save line item custom data passed to Order.create
+38510,2026-12-07T16:56:29Z,Fix date format typo in CRM_Case_Form_TaskTest
+38522,2026-12-07T21:17:19Z,AGENTS.md: direct BAO_Query issues to the SearchKit migration
+38523,2026-12-07T21:17:42Z,Mark BAO_Query object classes with our plan to replace with SK
+38524,2026-12-07T20:33:06Z,6.22 to master
+38528,2026-12-07T22:36:25Z,PR Commands - Require force to port to the current base
