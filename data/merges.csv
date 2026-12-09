@@ -1189,3 +1189,15 @@ number,merged_at,title
 38529,2026-12-08T03:07:01Z,REF - Remove references to deprecated Activity fields & tokens
 38538,2026-12-08T10:20:59Z,"Record Payment: call the email a payment notification, not a receipt"
 38543,2026-12-08T13:06:50Z,Remove unused $count parameter from generatePermissionClause
+38364,2026-12-08T15:45:27Z,Fix mailing preview
+38476,2026-12-08T19:36:08Z,"AdminUI - Move ""Administer Contact Types"" to core"
+38506,2026-12-08T19:11:18Z,Fix case-insensitive privacy operator handling
+38546,2026-12-08T19:26:24Z,Fix custom field range _to grouping match
+38547,2026-12-08T14:11:28Z,AdminUI: Extra instructions for pre-migration checks
+38548,2026-12-08T17:44:41Z,"AdminUI - Hide row actions for reserved records, matching legacy screens"
+38550,2026-12-08T16:24:58Z,"AdminUI - Show SMS providers with no domain, matching legacy screen"
+38552,2026-12-08T18:19:59Z,"AdminUI - Require administer CiviCRM for Relationship Types, PDF Form…"
+38553,2026-12-08T18:48:07Z,AdminUI - Add Enable/Disable to Mail Accounts
+38554,2026-12-08T21:14:07Z,"AdminUI - Update ""Manage Groups"" links"
+38556,2026-12-08T23:18:08Z,"AdminUI - Match legacy route permissions for Label Formats, Location …"
+38557,2026-12-09T00:43:56Z,Errors such as TypeError in user-entered Smarty escape uncaught instead of becoming CRM_Core_Exception
