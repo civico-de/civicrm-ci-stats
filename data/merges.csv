@@ -1201,3 +1201,9 @@ number,merged_at,title
 38554,2026-12-08T21:14:07Z,"AdminUI - Update ""Manage Groups"" links"
 38556,2026-12-08T23:18:08Z,"AdminUI - Match legacy route permissions for Label Formats, Location …"
 38557,2026-12-09T00:43:56Z,Errors such as TypeError in user-entered Smarty escape uncaught instead of becoming CRM_Core_Exception
+37134,2026-12-09T05:38:09Z,SearchKit: Align form fields in task dialogs using Form2
+38120,2026-12-09T05:35:42Z,standaloneusers - remove authx_login_cred+=pass
+38527,2026-12-09T05:29:24Z,Convert CRM_Core_BAO_FinancialTrxnTest to APIv4
+38563,2026-12-09T02:52:38Z,6.22
+38566,2026-12-09T13:16:11Z,AdminUI - Restrict screens whose API needs administer CiviCRM to admins
+38569,2026-12-09T10:33:26Z,"AdminUI - Move ""Date Preferences"" to core"
