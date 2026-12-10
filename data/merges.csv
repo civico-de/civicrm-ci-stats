@@ -1207,3 +1207,15 @@ number,merged_at,title
 38563,2026-12-09T02:52:38Z,6.22
 38566,2026-12-09T13:16:11Z,AdminUI - Restrict screens whose API needs administer CiviCRM to admins
 38569,2026-12-09T10:33:26Z,"AdminUI - Move ""Date Preferences"" to core"
+38531,2026-12-09T14:45:34Z,Remove broken civicrm/petition/browse page
+38534,2026-12-10T03:31:27Z,Inbound mail: skip unparseable Maildir messages and non-files cleanly
+38565,2026-12-09T14:03:43Z,Remove some early syntax conformance attempts & clean up calling test class
+38567,2026-12-09T14:18:06Z,AdminUI - Require component permissions for Financial and Membership …
+38568,2026-12-09T14:57:08Z,"AdminUI - Move ""Import/Export Mappings"" to core"
+38572,2026-12-09T16:29:58Z,Api - Improve payment processor permissions
+38579,2026-12-09T18:12:38Z,AdminUI - Only offer Download in bulk on screens with reserved records
+38582,2026-12-10T01:22:31Z,REF - Switch delete custom data button to use Api4
+38591,2026-12-09T22:26:56Z,Permission - Improve implication hierarchy & tests
+38592,2026-12-09T22:37:55Z,Permission - Revove redundant checks for 'access CiviCRM'
+38594,2026-12-10T01:25:39Z,Permissions - Make 'administer payment processors' stand alone
+38596,2026-12-10T00:02:25Z,Show informative validation error when trying to import a non-UTF-8 CSV
