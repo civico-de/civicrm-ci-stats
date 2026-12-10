@@ -1219,3 +1219,10 @@ number,merged_at,title
 38592,2026-12-09T22:37:55Z,Permission - Revove redundant checks for 'access CiviCRM'
 38594,2026-12-10T01:25:39Z,Permissions - Make 'administer payment processors' stand alone
 38596,2026-12-10T00:02:25Z,Show informative validation error when trying to import a non-UTF-8 CSV
+38313,2026-12-10T16:38:35Z,dev/core#6952 - SearchKit: Don't force optional fields in custom sear…
+38589,2026-12-10T13:04:58Z,"AdminUI - Move ""Payment Processors"" to core"
+38590,2026-12-10T13:02:25Z,"AdminUI - Move ""Headers, Footers, and Automated Messages"" to civi_mail"
+38593,2026-12-10T15:24:19Z,Avoid risk of data deletion when the extension is missing from disk
+38597,2026-12-10T13:39:18Z,"AdminUI - Fix saving name badges, fix copy action"
+38598,2026-12-10T13:46:23Z,Prevent spurious error and close modal when merging contacts in SK after flipping
+38599,2026-12-10T05:07:43Z,6.22
