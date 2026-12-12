@@ -1228,3 +1228,12 @@ number,merged_at,title
 38599,2026-12-10T05:07:43Z,6.22
 36519,2026-12-10T20:52:32Z,AdminUI - Add a SearchKit-based Manage Tags screen
 38400,2026-12-10T23:22:52Z,SearchKit - load first run as fast as possible
+36374,2026-12-12T00:08:29Z,ext_repo_download setting
+38619,2026-12-11T21:52:33Z,AdminUI - Add Participant Statuses screen
+38622,2026-12-11T23:18:03Z,"AdminUI - Move ""CiviCRM Queues"" to core"
+38630,2026-12-11T22:40:07Z,Fully deprecate the old CRM.api
+38631,2026-12-11T15:10:34Z,Add myself to the contributors' list
+38634,2026-12-11T20:44:41Z,dev/core#1793 - File follow-up activities on the case of the activity they follow up
+38636,2026-12-11T20:24:07Z,"show Open the ""View complete message"" link in a new browser tab"
+38637,2026-12-11T22:50:30Z,[REF] Managed entity code cleanup & api bump
+38640,2026-12-11T21:52:19Z,TestData - Fix ref to nonexistant permission
