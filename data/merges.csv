@@ -1240,3 +1240,5 @@ number,merged_at,title
 38609,2026-12-12T16:09:06Z,"AdminUI - Option values groundwork, and Gender Options screen"
 38617,2026-12-12T16:20:05Z,"AdminUI - Add Safe File Extensions, ACL Roles and Activity Types screens"
 38653,2026-12-13T04:19:51Z,package.json - Drop extra dependencies
+38657,2026-12-13T18:46:28Z,SearchKit - Renaming or removing a column leaves a stale suffixed sort
+38658,2026-12-13T20:59:52Z,"Add invoice_id as quicksearch option, replacing invoice_number"
