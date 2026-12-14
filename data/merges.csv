@@ -1242,3 +1242,11 @@ number,merged_at,title
 38653,2026-12-13T04:19:51Z,package.json - Drop extra dependencies
 38657,2026-12-13T18:46:28Z,SearchKit - Renaming or removing a column leaves a stale suffixed sort
 38658,2026-12-13T20:59:52Z,"Add invoice_id as quicksearch option, replacing invoice_number"
+38624,2026-12-14T13:09:51Z,"AdminUI - Move ""Mail Accounts"" to civi_mail"
+38645,2026-12-14T09:56:48Z,Permissions - Clarify the description of administer system vs data
+38652,2026-12-14T14:38:26Z,Permissions - Explicit access_arguments on Access Control routes
+38659,2026-12-14T14:39:39Z,Permissions - Explicit access_arguments on Synchronize Users route
+38660,2026-12-14T14:41:16Z,Permissions - Align Edit Role Afform permission with Role API
+38662,2026-12-14T14:44:14Z,Permissions - Use 'access CiviReport' for Reports Listing admin route
+38664,2026-12-14T14:59:09Z,AdminUI - Display group smartness
+38670,2026-12-14T15:38:55Z,Hide test_facades extension
