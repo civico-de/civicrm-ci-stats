@@ -1250,3 +1250,9 @@ number,merged_at,title
 38662,2026-12-14T14:44:14Z,Permissions - Use 'access CiviReport' for Reports Listing admin route
 38664,2026-12-14T14:59:09Z,AdminUI - Display group smartness
 38670,2026-12-14T15:38:55Z,Hide test_facades extension
+38663,2026-12-15T11:29:49Z,Merge 6.22 to master
+38667,2026-12-15T01:36:39Z,Optimize case any count
+38669,2026-12-14T20:20:05Z,VersionCheck - remove hash after 2024-09-01
+38671,2026-12-14T16:25:47Z,"AdminUI - Move ""Event Templates"" to civi_event"
+38675,2026-12-14T20:14:32Z,PR Commands - Add /resolve-outdated to resolve your own outdated review threads
+38679,2026-12-15T06:57:03Z,Add contributor Cristiano Solarino
