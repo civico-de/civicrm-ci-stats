@@ -1279,3 +1279,16 @@ number,merged_at,title
 38692,2026-12-15T21:00:25Z,6.22 to master
 38696,2026-12-16T04:42:49Z,REF - Use api4 for Payment Processor Type form
 38697,2026-12-16T05:08:41Z,Api4 - Minor fixes to HierarchicalEntitySubscriber
+37323,2026-12-16T16:23:07Z,Riverlea: dev/user-interface#106 increase the value for the width of crm-form-date
+38604,2026-12-16T14:06:37Z,Afform Conditionals - more consistent type handling
+38612,2026-12-16T13:28:47Z,"AdminUI - Add Event Types, Participant Roles and Participant Listing screens"
+38613,2026-12-16T13:29:57Z,"AdminUI - Add Payment Methods, Accepted Credit Cards and Soft Credit Types screens"
+38614,2026-12-16T13:31:11Z,"AdminUI - Add Case Statuses, Redaction Rules and Encounter Medium screens"
+38615,2026-12-16T13:32:15Z,"AdminUI - Add Campaign Types, Campaign Status, Engagement Index and Survey Types screens"
+38616,2026-12-16T13:26:24Z,AdminUI - Add Manage Report Templates and Create New Report from Template screens
+38678,2026-12-16T14:05:25Z,Navigation - Align optionGroup paths with edit permissions
+38702,2026-12-16T15:20:24Z,"AdminUI - Move ""Premiums"" to civi_contribute"
+38706,2026-12-16T17:30:58Z,"AdminUI - Move ""Assigned Financial Accounts"" to civi_contribute"
+38707,2026-12-16T15:43:13Z,"AdminUI - Move ""Membership Status Rules"" to civi_member"
+38710,2026-12-16T17:37:55Z,"AdminUI - Move ""Manage ACLs"" to core"
+38713,2026-12-16T15:19:53Z,AdminUI - Fix Approve/Reject on Personal Campaign Pages
