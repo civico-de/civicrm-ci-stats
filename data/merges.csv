@@ -1256,3 +1256,26 @@ number,merged_at,title
 38671,2026-12-14T16:25:47Z,"AdminUI - Move ""Event Templates"" to civi_event"
 38675,2026-12-14T20:14:32Z,PR Commands - Add /resolve-outdated to resolve your own outdated review threads
 38679,2026-12-15T06:57:03Z,Add contributor Cristiano Solarino
+38477,2026-12-15T16:29:41Z,dev/core#6972 - CiviMail - Count recipients with APIv4 Mailing.calculateRecipients
+38483,2026-12-16T00:35:15Z,Riverlea - Remove mostly redundant overrides
+38549,2026-12-16T00:35:30Z,Api4 - Add SqlFunction FISCAL_YEAR
+38551,2026-12-16T00:36:06Z,SearchKit - Support hierarchical displays with multiple parents
+38586,2026-12-16T00:31:26Z,SearchKit - Align empty value in UI & runtime
+38587,2026-12-16T04:53:40Z,AdminUI - Move LocationTypes screen to core
+38602,2026-12-16T00:36:04Z,RolePermission - Show duplicates in tree
+38610,2026-12-15T15:08:11Z,"AdminUI - Add screens for contact dropdown options (prefixes, suffixes, phone types...)"
+38611,2026-12-15T15:09:09Z,"AdminUI - Add Email Greeting, Postal Greeting and Addressee format screens"
+38618,2026-12-16T01:57:49Z,AdminUI - Add Option Groups screen
+38621,2026-12-15T19:38:48Z,"AdminUI - Move ""SMS Providers"" to a new civi_sms extension"
+38643,2026-12-16T00:30:25Z,ManagedEntities - Ensure declaration order doesn't matter
+38661,2026-12-16T03:25:35Z,Permissions - Use 'administer payment processors' for Payment Process…
+38668,2026-12-15T16:30:23Z,VersionCheck - use Guzzle
+38672,2026-12-15T15:18:06Z,"AdminUI - Move ""Membership Types"" to civi_member"
+38674,2026-12-16T00:09:42Z,SearchKit - Only show links to paths the user can access
+38677,2026-12-15T16:40:33Z,APIv4 - Fix failure to pass bool from cli (ie `loadOptions=1`)
+38687,2026-12-15T15:12:49Z,[REF] add CRM_Utils_Http::getGuzzleClient with default timeout
+38689,2026-12-15T18:00:21Z,Keep generic 'Download Spreadsheet' action on Afform Submission list
+38690,2026-12-15T20:14:56Z,Member tab - load the organisation's membership types with APIv4
+38692,2026-12-15T21:00:25Z,6.22 to master
+38696,2026-12-16T04:42:49Z,REF - Use api4 for Payment Processor Type form
+38697,2026-12-16T05:08:41Z,Api4 - Minor fixes to HierarchicalEntitySubscriber
