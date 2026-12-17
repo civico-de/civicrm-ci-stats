@@ -1292,3 +1292,15 @@ number,merged_at,title
 38707,2026-12-16T15:43:13Z,"AdminUI - Move ""Membership Status Rules"" to civi_member"
 38710,2026-12-16T17:37:55Z,"AdminUI - Move ""Manage ACLs"" to core"
 38713,2026-12-16T15:19:53Z,AdminUI - Fix Approve/Reject on Personal Campaign Pages
+38688,2026-12-16T20:13:46Z,Custom fields empty in afform submission SK
+38703,2026-12-16T21:05:04Z,"AdminUI - Move ""Event Name Badge Layouts"" to civi_event"
+38704,2026-12-16T19:05:17Z,"AdminUI - Move ""Financial Types"" to civi_contribute"
+38705,2026-12-16T22:14:33Z,"AdminUI - Move ""Financial Accounts"" to civi_contribute"
+38708,2026-12-16T22:11:30Z,AdminUI - Show Label Formats on the shared option values search
+38709,2026-12-16T23:41:07Z,AdminUI - Show Print Page (PDF) Formats on the shared option values search
+38711,2026-12-16T20:08:22Z,"AdminUI - Move ""Assign Users to ACL Roles"" to core"
+38712,2026-12-16T19:57:17Z,"AdminUI - Move ""Scheduled Jobs"" and ""Scheduled Jobs Log"" to core"
+38715,2026-12-16T19:57:03Z,Riverlea: Select2 min-width icon overlap fix
+38719,2026-12-16T22:12:48Z,PriceSet - Improve copy action
+38722,2026-12-16T23:44:57Z,AdminUI - Keep the set/field filter on the Price Fields and Price Field Options lists
+38723,2026-12-16T23:41:19Z,"AdminUI - Move ""Personal Campaign Pages"" to civi_contribute"
