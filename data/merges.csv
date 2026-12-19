@@ -1304,3 +1304,46 @@ number,merged_at,title
 38719,2026-12-16T22:12:48Z,PriceSet - Improve copy action
 38722,2026-12-16T23:44:57Z,AdminUI - Keep the set/field filter on the Price Fields and Price Field Options lists
 38723,2026-12-16T23:41:19Z,"AdminUI - Move ""Personal Campaign Pages"" to civi_contribute"
+11241,2018-06-21T21:57:20Z,"CRM-21392 Allow viewing groups/smartgroups as as other entities (eg. memberships, events)"
+33692,2026-12-19T15:00:25Z,redis acl based authorisation fixes
+34180,2026-12-19T15:03:40Z,Fix payment processor selection persistence
+34862,2026-12-19T15:09:14Z,fix PHP warnings when custom group is empty
+35812,2026-12-19T17:05:38Z,Include Contribution Page in main area of New Contribution form
+35995,2026-12-19T17:09:39Z,Use Order API to create recur directly for Formbuilder payments
+36324,2026-12-19T17:14:08Z,dev/core#6657 - SqlGroup: skip the cache write instead of aborting when the lock is unavailable
+37432,2026-12-19T17:45:24Z,dev/core#6648 Standalone - substitute %%mid%%/%%cid%% tokens in breadcrumbs
+37704,2026-12-18T08:27:33Z,dev/core#6262 Financial account delete - say why it can't be deleted instead of 'header account'
+37841,2026-12-19T17:32:39Z,Use only one extension cache group
+37927,2026-12-19T17:33:56Z,Afform - Hide Campaign machine name from FormBuilder
+38246,2026-12-18T15:01:55Z,ChartKit - render Series bar charts as grouped bars
+38457,2026-12-17T02:54:15Z,dev/core#6994 Accept locale-formatted numbers when saving a profile
+38526,2026-12-17T02:52:57Z,Convert CRM_Event_BAO_AdditionalPaymentTest to APIv4
+38530,2026-12-17T21:51:30Z,Add contribution_recur tokens for the subscription management urls
+38584,2026-12-17T15:18:59Z,AdminUI - Move RelationshipTypes screen to core 
+38603,2026-12-18T03:17:13Z,Schema - Make boolean fields required (NOT NULL)
+38724,2026-12-17T14:24:45Z,"AdminUI - Move ""Mailing Click-throughs"" to civi_mail"
+38726,2026-12-17T05:22:08Z,Trim down deleted-files-list.json
+38728,2026-12-17T01:04:08Z,Merge 6.22 to master
+38729,2026-12-17T03:08:46Z,FormBuilder: fix loading empty required fields from draft
+38730,2026-12-17T02:56:02Z,Provide more clarity for AI and humans about supported api surface area
+38731,2026-12-18T02:57:04Z,"FormBuilder: stop adding junk keys to the ""extra"" field values"
+38734,2026-12-18T03:23:17Z,"AdminUI - Move ""Price Sets"", ""Price Fields"" and ""Price Field Options"" to core"
+38735,2026-12-17T14:30:31Z,Option values - Move the shared Administer_Option_Values search to core
+38737,2026-12-18T01:51:44Z,Event - Copy opens the new event form filled in from the original
+38738,2026-12-18T02:07:22Z,"AdminUI - Add the new ""Manage Events"" next to the legacy one"
+38739,2026-12-18T03:02:50Z,SearchKit tables - Hide the pager when there is only one page
+38743,2026-12-17T15:18:10Z,added lock 🔒 in section 'Editing Contacts' of display preferences
+38744,2026-12-17T19:32:58Z,Option values - Use the shared search for Survey and Custom Field Options
+38745,2026-12-17T16:42:06Z,Relationship Types - Show contact type labels that contain braces
+38746,2026-12-17T16:45:36Z,Managed entities - Keep local changes when a record moves to another module
+38747,2026-12-18T02:56:26Z,GroupContact - Deprecate unused 'email_id' column
+38748,2026-12-17T22:08:33Z,dev/core#7039 Include elements directory in distmaker builds
+38749,2026-12-18T01:08:29Z,"AdminUI - Add a ""Find Soft Credits"" search"
+38750,2026-12-17T23:28:43Z,"Relationship Types - Use ""administer CiviCRM data"" for the screen, form, API and menu"
+38751,2026-12-17T21:46:26Z,Managed entities - 'replaces' can list several former locations
+38755,2026-12-18T01:14:56Z,Managed entities - Fix 'replaces' lists that include the current location or find several records
+38758,2026-12-18T03:21:56Z,Fix tests for less use of unsupported or deprecated functions
+38764,2026-12-18T20:20:16Z,Riverlea: fixes select2 regression
+38766,2026-12-18T20:19:19Z,Test data - Second domain menu items use the same permissions as the first
+38769,2026-12-18T17:59:47Z,FormBuilder searches - Drop inlined relative date options from date filters
+38771,2026-12-18T20:16:22Z,Don't call hook_civicrm_merge when merging tags
