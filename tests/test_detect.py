@@ -170,5 +170,16 @@ class MergeWindow(unittest.TestCase):
         self.assertFalse(detect.is_comparable(without))
 
 
+class EdgeCases(unittest.TestCase):
+    def test_empty_intervals_do_not_overlap_either_way(self):
+        jobs = [dict(node="test", started=a, completed=b) for a, b in [(1, 4), (2, 2), (2, 2), (3, 5)]]
+        detect.add_parallel(jobs)
+        self.assertEqual([job["parallel"] for job in jobs], [1, 0, 0, 1])
+
+    def test_no_relative_change_without_baseline(self):
+        points = [dict(pr=i, duration=i // detect.WINDOW) for i in range(2 * detect.WINDOW)]
+        self.assertEqual(detect.series_events(("suite", "build", "profile", "node"), points), [])
+
+
 if __name__ == "__main__":
     unittest.main()

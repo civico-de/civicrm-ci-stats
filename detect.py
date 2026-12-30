@@ -47,7 +47,10 @@ def add_parallel(jobs):
     by_node = defaultdict(list)
     for job in jobs:
         if job["node"] and job["started"] and job["completed"]:
-            by_node[job["node"]].append(job)
+            if job["started"] < job["completed"]:
+                by_node[job["node"]].append(job)
+            else:
+                job["parallel"] = 0
     for group in by_node.values():
         starts = sorted(job["started"] for job in group)
         ends = sorted(job["completed"] for job in group)
@@ -67,13 +70,16 @@ def series_events(key, points):
         if min(len({p["pr"] for p in before}), len({p["pr"] for p in after})) < MIN_PRS:
             continue
         old, new = [p["duration"] for p in before], [p["duration"] for p in after]
-        delta, change = cliffs_delta(old, new), median(new) / median(old) - 1
+        baseline = median(old)
+        if baseline == 0:
+            continue
+        delta, change = cliffs_delta(old, new), median(new) / baseline - 1
         if abs(delta) < MIN_SEPARATION or abs(change) < MIN_CHANGE or (delta > 0) != (change > 0):
             continue
         count_old, count_new = median(p["tests"] for p in before), median(p["tests"] for p in after)
         event = {
             "suite": key[0], "bldtype": key[1], "bkprof": key[2], "node": key[3], "at": after[0]["at"],
-            "last_before": before[-1]["at"], "first_after": after[0]["at"], "old": median(old), "new": median(new), "runs": before + after, "change": change, "score": abs(delta * change),
+            "last_before": before[-1]["at"], "first_after": after[0]["at"], "old": baseline, "new": median(new), "runs": before + after, "change": change, "score": abs(delta * change),
             "tests_changed": count_old > 0 and abs(count_new / count_old - 1) > TEST_COUNT_TOLERANCE,
             "parallel_before": median(p["parallel"] for p in before), "parallel_after": median(p["parallel"] for p in after),
         }

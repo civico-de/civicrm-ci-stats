@@ -13,6 +13,7 @@ import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime, timedelta
+from html.parser import HTMLParser
 from pathlib import Path
 
 BASE = "https://test.civicrm.org/duderino"
@@ -63,13 +64,45 @@ def parse_batch(page, kind, batch):
     return {"tasks": tasks, "pending": int(pending.group(1)), "latest": latest, "pr": pr.group(1) if pr else ""}
 
 
+class ParameterTable(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.params = None
+        self.active = False
+        self.row = []
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self.row = []
+        elif tag in ("td", "th"):
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self.cell is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+            self.cell = None
+        elif tag == "tr":
+            if self.row == ["Parameter", "Value"] and self.params is None:
+                self.params = {}
+                self.active = True
+            elif self.active and len(self.row) == 2 and self.row[0] in PARAMS:
+                self.params[self.row[0]] = self.row[1]
+        elif tag == "table":
+            self.active = False
+
+
 def parse_params(page):
-    text = text_of(page)
-    match = re.search(r"Parameter Value (.*?)(?:Jenkins Build|$)", text)
-    if match is None:
+    table = ParameterTable()
+    table.feed(page)
+    table.close()
+    if table.params is None:
         raise ParseError("task: parameter table not found")
-    parts = re.split(rf"(?:^|\s)({'|'.join(PARAMS)})(?=\s|$)", match.group(1).strip())
-    return {key: value.strip() for key, value in zip(parts[1::2], parts[2::2])}
+    return table.params
 
 
 def parse_task(page):

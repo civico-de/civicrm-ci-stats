@@ -335,5 +335,14 @@ class Running(unittest.TestCase):
             collect.fetch_merges(endless, TOKEN, NOW)
 
 
+class Parameters(unittest.TestCase):
+    def test_only_read_the_corresponding_value_cell(self):
+        page = TASK.replace("</table>", "<tr><td>CIVIX_TYPE</td><td>src</td></tr></table>")
+        page = page.replace("phpunit-e2e phpunit-uf", "<code>suite &amp; PATCH</code>")
+        params = collect.parse_params(page)
+        self.assertEqual(params["ORNERY"], "disable")
+        self.assertEqual(params["SUITE"], "suite & PATCH")
+
+
 if __name__ == "__main__":
     unittest.main()
